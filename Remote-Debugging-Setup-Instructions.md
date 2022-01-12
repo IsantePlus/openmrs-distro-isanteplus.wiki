@@ -12,7 +12,9 @@ Assumptions:
 * bring up command pallet (command/ctrl+shift+p)
 * write 'SSH config' and open SSH configuration file
 * add entry for your ssh connection if it doesn't exist 
-`Host alias
+```
+Host alias
   User ubuntu
-  HostName <ip-config>`
+  HostName <ip-config>
+```
 
